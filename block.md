@@ -1,4 +1,4 @@
-Serialized block from solana validator with the various byte arrays base-56 encoded
+Serialized block from [a test solana validaotr](https://github.com/firedancer-io/firedancer/wiki/solana-test-validator) with the various byte arrays base-56 encoded
 
 [instruction format](https://docs.solana.com/developing/programming-model/transactions#instruction-format)
 
