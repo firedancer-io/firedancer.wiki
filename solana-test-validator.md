@@ -54,3 +54,5 @@ Signature: EBx7ukSFjerkzdrZqe4oSnehaubUiQpQ6NEhzR5SpuXoQsGxpaWg2r16MQ2XrVFQcaPfC
 `
 
 # Wait for the next 100 block boundry and then control-C the validator
+
+[Resulting block](https://github.com/firedancer-io/firedancer/wiki/block)
