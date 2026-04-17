@@ -6,5 +6,12 @@ Feature Gates that are not yet activated on Mainnet and have been through intern
 | `bn2oPgpkzQPT3tohMaAsMVGjhDmmDa4jCaVPqCFmtxM` | `alt_bn128_little_endian` |
 | `b1sgUiJ3qu7hYm3tNDyyqZNQd6gLGJmJppnLNa93PCQ` | `enable_bls12_381_syscall` |
 | `bn1hKNURMGQaQoEVxahcEAcqiX3NwRs6hgKKNSLeKxH` | `enable_alt_bn128_g2_syscalls` |
+| `vcmrbYbiMVKaq1snKP6eCacNDcr6qZvpCNUjmk6gxvZ` | `validate_chained_block_id` |
+| `76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B` | `delay_commission_updates` |
+| `2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a` | `remove_simple_vote_from_cost_model` |
+| `ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP` | `replace_spl_token_with_p_token` |
+| `rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h` | `relax_programdata_account_check_migration` |
+| `STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk` | `upgrade_bpf_stake_program_to_v5` |
+| `6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331` | `create_account_allow_prefund` |
 
 If a feature is not activated on Mainnet or is not in the table above it has not been through internal audit.
