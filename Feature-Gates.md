@@ -13,5 +13,6 @@ Feature Gates that are not yet activated on Mainnet and have been through intern
 | `rexav5eNTUSNT1K2N7cfRjnthwhcP5BC25v2tA4rW4h` | `relax_programdata_account_check_migration` |
 | `STk5Xj8hdAx3sTzmtJ3QysKkq6X2A3yj73JtxttiRyk` | `upgrade_bpf_stake_program_to_v5` |
 | `6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331` | `create_account_allow_prefund` |
+| `5cC3foj77CWun58pC51ebHFUWavHWKarWyR5UUik7dnC` | `enable_sbpf_v3_deployment_and_execution` |
 
 If a feature is not activated on Mainnet or is not in the table above it has not been through internal audit.
