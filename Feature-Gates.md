@@ -1,4 +1,4 @@
-Feature gates that Firedancer `main` branch supports and have been through internal audit. These are eligible for the Firedancer bounty program. If a feature is not activated on Mainnet or is not in the table below it is not eligible for the Firedancer bounty program.
+Feature gates that the Firedancer `main` branch supports and have been through internal audit. These are eligible for the Firedancer bounty program. If a feature is not activated on Mainnet or is not in the table below it is not eligible for the Firedancer bounty program.
 
 Note that for many of these we only support the activated path, to reduce code bloat. We do not support feature activations in an order that is different to the expected mainnet schedule.
 
