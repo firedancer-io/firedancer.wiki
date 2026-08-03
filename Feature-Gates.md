@@ -12,7 +12,6 @@ Note that for many of these we only support the activated path, to reduce code b
 | `76dHtohc2s5dR3ahJyBxs7eJJVipFkaPdih9CLgTTb4B` | `delay_commission_updates` |
 | `ptokFjwyJtrwCa9Kgo9xoDS59V4QccBGEaRFnRPnSdP` | `replace_spl_token_with_p_token` |
 | `6sPDzwyARRExKH52LECxcGoqziH8G7SZofwuxi8Ja331` | `create_account_allow_prefund` |
-| `disCA4efguFL6Wqa4pGdG7jpjC7C5uiKzKnhEBqchBe` | `discard_unexpected_data_complete_shreds` |
 | `VAT9huvhPjRN9cyrPytq9rwvEJ3J4ADtjdncgZRyANJ` | `validator_admission_ticket` |
 | `6aHuNsUmwSzCEMjrBzBCYaxHAyAcQBjVES92JigHBDuC` | `limit_instruction_accounts` |
 | `2GCrNXbzmt4xrwdcKS2RdsLzsgu4V5zHAemW57pcHT6a` | `remove_simple_vote_from_cost_model` |
