@@ -1,6 +1,6 @@
 FOR INTERNAL AUDIT USE ONLY - NOT THE PUBLIC BOUNTY PROGRAM
 
-Feature gates that Firedancer has implemented and are ready for internal audit. This list is NOT the list of feature gates that are eligible for the public Firedancer bounty program.
+Feature gates that Firedancer has implemented in `main` and are ready for internal audit. This list is NOT the list of feature gates that are eligible for the public Firedancer bounty program.
 
 Note that for many of these we only support the activated path, to reduce code bloat. We do not support feature activations in an order that is different to the expected mainnet schedule.
 
