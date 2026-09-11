@@ -6,6 +6,9 @@ Note that for many of these we only support the activated path, to reduce code b
 
 | Key | Feature |
 |-----|---------|
+| `FEEXbxUuKobtrt1qNK5pjtzbPQhsppBTrNNG74xu4mai` | `relax_fee_payer_constraint` |
+| `55oikhjJ2LUi1xdgJ17ueRyHFURZEw32asT3iAKfh7gg` | `double_disinflation_rate` |
+| `3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf` | `custom_commission_collector` |
 | `txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL` | `enable_tx_v1` |
 | `s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr` | `upgrade_bpf_stake_program_to_v5_1` |
 | `DEJmsCntuYqbXtL5z5TxbaxJXFUJAFjf7TqWSF7YWjQg` | `relax_post_exec_min_balance_check` |
