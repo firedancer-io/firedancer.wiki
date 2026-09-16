@@ -4,6 +4,20 @@ Note that for many of these we only support the activated path, to reduce code b
 
 | Key | Feature |
 |-----|---------|
+| `3HcSrCTGXTUnrTueHi4DAwNuMxZSsm5xui2Ax3mgxHqf` | `custom_commission_collector` |
+| `txv1aq4pp281K9um3tnPgkfX8UqtFT6wcVW3hNezGLL` | `enable_tx_v1` |
+| `s51VGwCAgebo2745DSUris72RavoLkXGUmVJosESCXr` | `upgrade_bpf_stake_program_to_v5_1` |
+| `DEJmsCntuYqbXtL5z5TxbaxJXFUJAFjf7TqWSF7YWjQg` | `relax_post_exec_min_balance_check` |
+| `rnt8ZQpz2HYhX3DkYBDGjJS1a36mYq69oXka7JrhEdi` | `set_lamports_per_byte_to_6960` |
+| `rntTjNZ9boq8owDxjGVFHPfWNQPDaKiM5JcjxmDGg47` | `set_lamports_per_byte_to_696` |
+| `rntD7invRBswCAdKtRsh1G4psKjrPdS3BKqtnA78C7N` | `set_lamports_per_byte_to_1322` |
+| `rntCigrTppP5JdZz7K8TyN9sMzLdAcXp8SejYpVpX6D` | `set_lamports_per_byte_to_2575` |
+| `61BtM7BkDEE8Yq5fskEVAQT9mYA8qCejJWoLe5apqg81` | `set_lamports_per_byte_to_5080` |
+| `4a6f7o7iTcA8hRDCrPLkSatnt5Ykxiu36wo5p1Tt12wC` | `set_lamports_per_byte_to_6333` |
+| `iBRLjhJnkmDZgNoZRDMW11d8ZV7HvsL3vAyRjZB5npW` | `reduce_slot_time_to_200ms` |
+| `iBRLMc81UjRa8fn8A6eE8bJTnRbgQoPTynM51akENCV` | `reduce_slot_time_to_250ms` |
+| `iBRLL3k18HST852F1Mf3Lv83waTNQmmqvKDxvYGwQFL` | `reduce_slot_time_to_300ms` |
+| `iBRL5RuWhw4yqaAZu96RUULHckHTZAoe2b77qaV38JZ` | `reduce_slot_time_to_350ms` |
 | `LTDSzjZKFJMKHYpNycG1FrWwGGTaFFwqEFjB5GGLNVD` | `define_ltds_fee_only_semantics` |
 | `YbbRLkvenrocjGPGyoQE4wjnvYzTgfsk38NFmcYK7a5` | `loader_v3_minimum_extend_program_size` |
 | `Eg7tXEwMZzS98xaZ1YHUbdRHsaYZiCsSaR6sKgxreoaj` | `commission_rate_in_basis_points` |
